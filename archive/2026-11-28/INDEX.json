@@ -1,0 +1,20 @@
+{
+  "schema": "zanistarast.archive-index.v1",
+  "repository": "veysieken000-ctrl/veysieken000-ctrl",
+  "source_commit": "ffcc9cac8aaa963457459005ccc4dd6db35ad94e",
+  "created_on": "2026-11-28",
+  "classification": "PREVIOUS_PUBLIC_EDITION",
+  "classification_does_not_assert_falsity": true,
+  "source_files": [
+    {
+      "path": "README.md",
+      "git_blob": "bee50137b9a840ab9b7cb50e95658d8561548470",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/KURUCU_KANONIK_EHAD_TEK_YEK_2026-10-16.md",
+      "git_blob": "312510036f6c6516468296019b9dff2e489e74a8",
+      "mode": "100644"
+    }
+  ]
+}
