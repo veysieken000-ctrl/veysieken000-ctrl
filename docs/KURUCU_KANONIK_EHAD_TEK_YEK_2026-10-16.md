@@ -1,3 +1,5 @@
+> Güncel yorum · 12 Aralık 2026: [Hebûn bağlamı](HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) bu altı konu için önceliklidir. Aşağıdaki 16 Ekim metni tarihsel kaynağıyla korunur; sonraki açıklamaları kendiliğinden içermez.
+
 # Zanistarast — Kurucu kanonik ontoloji ve düzeltme ilkeleri (16 Ekim 2026)
 
 > **Durum:** Kurucunun doğrudan açıklaması. Bu metin ontolojik/teolojik bir tanım ve tüm repo içerikleri için yorumlama ölçütüdür; ampirik ispat veya yazılım testinin geçtiği iddiası değildir.
