@@ -15,17 +15,23 @@ Zanistarast · 8 makale
 | 07 | 7 | [Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/tr.html) | L2-VARLIK | v09-r01 |
 | 08 | 8 | [Öz, Tek ve Yek: Kimlik ve Bütünlük](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v02-r01/tr.html) | ZS-HEB-C06 | v02-r01 |
 
-## H01 · Türkçe yeniden yazım taslağı
+## H01 · Türkçe yeniden yazım taslağı · Üçüncü şahıs
 
 **Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük**
 
 [PDF’yi oku](H01-Hebun-Ontolojisi.pdf) · [Word dosyasını indir](H01-Hebun-Ontolojisi.docx)
 
-## VAROLMA-DUZEN-SISTEM-01 · Türkçe yeniden yazım taslağı
+## VAROLMA-DUZEN-SISTEM-01 · Türkçe yeniden yazım taslağı · Üçüncü şahıs
 
 **Varolmanın Düzeni ve Sistem Haritası**
 
 [PDF’yi oku](VAROLMA-DUZEN-SISTEM-01.pdf) · [Word dosyasını indir](VAROLMA-DUZEN-SISTEM-01.docx)
+
+## H04 · Türkçe yeniden yazım taslağı · Üçüncü şahıs
+
+**6+Tek: İmkândan Sorumluluğa**
+
+[PDF’yi oku](H04-6-Tek.pdf) · [Word dosyasını indir](H04-6-Tek.docx)
 
 ## Seri sentezi
 
