@@ -15,4 +15,10 @@ Zanistarast · 8 makale
 | 07 | 7 | [Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/tr.html) | L2-VARLIK | v09-r01 |
 | 08 | 8 | [Öz, Tek ve Yek: Kimlik ve Bütünlük](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v02-r01/tr.html) | ZS-HEB-C06 | v02-r01 |
 
+## Seri sentezi
+
+[Hebûn Ontolojisi · Bütünsel Türkçe makale](HEBUN-ONTOLOJISI-BUTUNSEL-SENTEZ-TR.md)
+
+Öz, Tek ve Yek’ten fıtrata, Zelal’den Delal’e, kozmos zamanından ahlak ve hüküm zamanına uzanan ilişkileri sekiz makaleyle birlikte ele alır.
+
 [Zanistarast Sentezi →](../02-zanistarast-sentezi/)
