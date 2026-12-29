@@ -15,6 +15,12 @@ Zanistarast · 8 makale
 | 07 | 7 | [Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/tr.html) | L2-VARLIK | v09-r01 |
 | 08 | 8 | [Öz, Tek ve Yek: Kimlik ve Bütünlük](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v02-r01/tr.html) | ZS-HEB-C06 | v02-r01 |
 
+## H01 · Türkçe yeniden yazım taslağı
+
+**Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük**
+
+[PDF’yi oku](H01-Hebun-Ontolojisi.pdf) · [Word dosyasını indir](H01-Hebun-Ontolojisi.docx)
+
 ## Seri sentezi
 
 [Hebûn Ontolojisi · Bütünsel Türkçe makale](HEBUN-ONTOLOJISI-BUTUNSEL-SENTEZ-TR.md)
