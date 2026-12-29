@@ -21,6 +21,12 @@ Zanistarast · 8 makale
 
 [PDF’yi oku](H01-Hebun-Ontolojisi.pdf) · [Word dosyasını indir](H01-Hebun-Ontolojisi.docx)
 
+## VAROLMA-DUZEN-SISTEM-01 · Türkçe yeniden yazım taslağı
+
+**Varolmanın Düzeni ve Sistem Haritası**
+
+[PDF’yi oku](VAROLMA-DUZEN-SISTEM-01.pdf) · [Word dosyasını indir](VAROLMA-DUZEN-SISTEM-01.docx)
+
 ## Seri sentezi
 
 [Hebûn Ontolojisi · Bütünsel Türkçe makale](HEBUN-ONTOLOJISI-BUTUNSEL-SENTEZ-TR.md)
