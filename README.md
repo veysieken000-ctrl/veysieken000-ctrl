@@ -1,3 +1,5 @@
+**[Yeniden yazım dizini · 19 seri ve 77 makale](seriler/README.md)** · [Yazım kuralları](AGENTS.md)
+
 > Güncel kavram kaynağı: [Zanabûn’da ikinci bilen ve Rasterast’ın bilim–toplum ilişkisi](docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md) · [Makine kaydı](ZANABUN-CONTEXT.json).
 
 ## Güncel Hebûn ontolojisi · 12 Aralık 2026

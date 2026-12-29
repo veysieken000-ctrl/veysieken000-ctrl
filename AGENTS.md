@@ -1,3 +1,17 @@
+# Makalelerin yeniden yazımı
+
+Bu depo ChatGPT / Codex çalışma alanıdır. [19 seri ve 77 makalelik dizini](seriler/README.md) kullan. Zanistarast 36, Newroza Kawa Uygarlığı 39, genel çerçeve 2 makaledir. Seri sırasını ve her makalenin kaynak kimliğini koru.
+
+## Yazarın düşüncesine ve diline sadakat
+
+1. Önce ilgili makalenin tam metnini, yazarın doğrudan açıklamalarını ve düzeltmelerini oku. Daha önce açıklanmış bir konuyu yazara tekrar anlattırma. Yazarın son düzeltmesini eski özetlere ve önceki yapay zekâ yorumlarına göre öncelikli tut.
+2. Yazarın kendi görüşünü, terimlerini, örneklerini ve gerekçelerini onun anlatım sırasıyla aktar. Kendi görüşünü, varsayımını, itirazını veya sonucunu ekleme. Bir iddianın kapsamını ve kesinlik derecesini koru.
+3. Yazarın Hz. Âdem’den atoma, atomdan ahlaka ve hükme uzanan anlatımında geçişleri ve aralarındaki bağı koru. Her geçişi yazarın verdiği gerekçeyle anlat. Bu diziyi ilgisiz makalelere kalıp olarak uygulama.
+4. “İlk bilen” ve “ikinci bilen” kavramlarını yazarın ilgili bağlamdaki tanımlarıyla kullan. İlk bilenin kimliğine dair kendi tahminini, insan veya hayvan seçeneklerini ve bunlardan türetilen soruları metne sokma.
+5. Düşünceyi açık, doğal ve doğrudan Türkçeyle anlat. “Bu o anlama gelmez”, “bu göstermez”, “bu ispatlamaz”, “bu değildir” gibi kendiliğinden eklenen savunma cümlelerini ve tekrarlanan çekinceleri çıkar. Yazarın bizzat yaptığı ayrımları ve eleştirileri koru.
+6. Eksik bir bağlantıyı tahminle tamamlama. Önce kaynakları araştır. Çözülemeyen noktayı makale dışında ayrı bir çalışma notunda belirt. Başlık, alıntı, atıf veya kaynak kimliği uydurma.
+7. Teslimden önce her paragrafı kaynakla karşılaştır. Eklenmiş yorumları çıkar, atlanan gerekçeleri geri getir, kavramları ve geçiş sırasını denetle. Önceki sürümleri koru. Bu açık depoya özel yazışmaları veya yayıma açılmamış metinleri yükleme.
+
 ## Güncel Zanabûn ve Rasterast tanımı · 12 Aralık 2026
 
 Önce [ikinci bilen ve bilim–toplum açıklamasını](docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md) ve [ZANABUN-CONTEXT.json](ZANABUN-CONTEXT.json) dosyasını oku. İkinci bilen epistemolojide sonucun kesinleşmiş doğruluk karşılığıdır. İnsan, hakem veya ikinci model sayısı bilgi tanımının koşulu değildir. İnsanların kaynak incelemesi ve bağımsız değerlendirmesi kendi görev adıyla yazılır. Rasterast’ın Hebûn ontolojisi ve Zanabûn epistemolojisine dayanan iki bağlamını bilimde doğrulama filtresi/kök, toplumda yaklaşım/gövde olarak açıkla; proje adlarını bu ayrımın tanımı yerine koyma. Kurucunun asgari durum ifadesini ve asistanın yorumunu ayrı tut; yeni eşik veya kurucu sözü ekleme. Eski iki insan koşulunu kaynaktan yeniden üretme.
