@@ -1,6 +1,8 @@
 # Makalelerin yeniden yazımı
 
-Bu depo ChatGPT / Codex çalışma alanıdır. [19 seri ve 77 makalelik dizini](seriler/README.md) kullan. Zanistarast 36, Newroza Kawa Uygarlığı 39, genel çerçeve 2 makaledir. Seri sırasını ve her makalenin kaynak kimliğini koru.
+Bu depo ChatGPT / Codex çalışma alanıdır. [19 seri ve 77 makalelik dizini](seriler/README.md) kullan. Zanistarast 36, Newroza Kawa Uygarlığı 41 makaledir. Seri sırasını ve her makalenin kaynak kimliğini koru.
+
+Her makaleyi kendi sorusu ve yazarın açıklaması üzerinden üçüncü şahısla kur. Hebûn’un sekiz makalesinde varlığın ne olduğuna, nasıl var olduğuna ve nasıl devam ettiğine odaklan. Su örneğini Hebûn’a geri ekleme. Kürdistan 18. seride, Fıtrat ve Ahlak Çağı 19. seride yer alır.
 
 ## Yazarın düşüncesine ve diline sadakat
 

@@ -4,6 +4,22 @@ Newroza Kawa Uygarlığı · 9 makale
 
 [Seriler](../README.md) · [Yazım kuralları](../../AGENTS.md)
 
+## Türkçe taslaklar
+
+| Genel | Seri | Makale | Ana soru | Dosyalar |
+|---:|---:|---|---|---|
+| 53 | 1 | Newroza Kawa Aksiyolojisi: Çatışan Değerler ve Kamusal Karar | Birbiriyle yarışan değerler arasında nasıl tercih yapılır? | [Word](NK-AXIO-C08.docx) · [PDF](NK-AXIO-C08.pdf) |
+| 54 | 2 | Fıtrî Düzen ve İradeli Ahlak: Hüküm, Hayatın Devamı ve Gerekçeli Yükümlülük | Fıtrat insanın iradî tercihine nasıl yön verir? | [Word](A07.docx) · [PDF](A07.pdf) |
+| 55 | 3 | Niyet, Eylem, Sonuç ve Sorumluluk | Niyet ve sonuç sorumluluğa nasıl katılır? | [Word](A08.docx) · [PDF](A08.pdf) |
+| 56 | 4 | Kötülük, Faillik ve Varlığın Daralması | Kötülük bir varlığın imkânlarını nasıl daraltır? | [Word](Y03-KOTULUK-01.docx) · [PDF](Y03-KOTULUK-01.pdf) |
+| 57 | 5 | Ahlaki Körlük ve Normalleştirme | Bir haksızlık nasıl olağan karşılanmaya başlar? | [Word](Y03-AHLAKI-DIKKAT-01.docx) · [PDF](Y03-AHLAKI-DIKKAT-01.pdf) |
+| 58 | 6 | Kültürler Arası Değer Değerlendirmesi | Farklı kültürlerde bir davranışın değeri nasıl karşılaştırılır? | [Word](Y03-KULTUR-DEGER-01.docx) · [PDF](Y03-KULTUR-DEGER-01.pdf) |
+| 59 | 7 | Kurucu Örneklikten Kurumsal Ölçütlere | Kurucu örnek kurumun günlük kararlarına nasıl yansır? | [Word](Y03-ORNEKLIK-01.docx) · [PDF](Y03-ORNEKLIK-01.pdf) |
+| 60 | 8 | Zanistarast’ta Hüküm, Etik ve Nihai Hesap Verme | İnsanın verdiği hüküm nasıl hesaba konu olur? | [Word](A09.docx) · [PDF](A09.pdf) |
+| 61 | 9 | Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği | Destek alan kişi seçeneklerini nasıl korur? | [Word](Y03-TASIYICI-OZERKLIK-01.docx) · [PDF](Y03-TASIYICI-OZERKLIK-01.pdf) |
+
+## Kaynak kayıtları
+
 | Genel sıra | Seri içi sıra | Makale | Kaynak kimliği | Sürüm |
 |---:|---:|---|---|---|
 | 53 | 1 | [Newroza Kawa Aksiyolojisi](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-AXIO-C08/v01-r01/tr.html) | NK-AXIO-C08 | v01-r01 |

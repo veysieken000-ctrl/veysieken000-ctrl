@@ -3,7 +3,7 @@
 **19 seri · 77 makale**  
 [Çalışma kuralları](../AGENTS.md) · [Yazar profili](../README.md) · [Kaynak dizin](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/821cda52aff74759aa4f64c82da8ad7b560f53d1/PUBLIC-MEDIA-SERIES-REGISTRY.json)
 
-Seri adına tıklayarak makalelerin Türkçe metinlerine, kaynak kimliklerine ve sürümlerine ulaşabilirsin. Genel sıra bu çalışma planına, seri içindeki sıra kaynak dizine aittir.
+Her seri klasöründe makalelerin ana soruları, Word ve PDF taslakları ile kaynak kayıtları bulunur. [Hebûn Ontolojisi’ni sekiz bölüm hâlinde oku](01-hebun/HEBUN-ONTOLOJISI-BUTUNSEL-SENTEZ-TR.md).
 
 ## Zanistarast · 36 makale
 
@@ -19,7 +19,7 @@ Seri adına tıklayarak makalelerin Türkçe metinlerine, kaynak kimliklerine ve
 | 08 | [Varlık, Dünya ve İnsan Tarihi](08-varlik-tarihi/) | 5 | 28–32 |
 | 09 | [Kanıt, Yöntem ve Sorumlu Kabul](09-yontem/) | 4 | 33–36 |
 
-## Newroza Kawa Uygarlığı · 39 makale
+## Newroza Kawa Uygarlığı · 41 makale
 
 | No | Seri | Makale sayısı | Genel sıra |
 |---:|---|---:|---:|
@@ -31,12 +31,9 @@ Seri adına tıklayarak makalelerin Türkçe metinlerine, kaynak kimliklerine ve
 | 15 | [Sanat, Kültür ve Güzellik](15-sanat/) | 3 | 67–69 |
 | 16 | [Ekoloji, Altyapı ve Dayanıklılık](16-ekoloji/) | 2 | 70–71 |
 | 17 | [Rasterast · Toplumsal Uygulamalar](17-rasterast-toplum/) | 3 | 72–74 |
-| 18 | [Uygarlık Tarihi · Newroza Kawa](18-uygarlik-tarihi-nk/) | 1 | 75 |
+| 18 | [Uygarlık Tarihi · Newroza Kawa](18-uygarlik-tarihi-nk/) | 2 | 75, 77 |
+| 19 | [Uygarlık Tarihi ve Yeni Çağ](19-uygarlik-ve-yeni-cag/) | 1 | 76 |
 
-## Genel çerçeve · 2 makale
+**Zanistarast** varlığın kuruluşundan bilginin doğruluk karşılığına ve bilimsel araştırmaya ilerler. [Zanistarast Sentezi](02-zanistarast-sentezi/) bu bağı ele alır.
 
-| No | Seri | Makale sayısı | Genel sıra |
-|---:|---|---:|---:|
-| 19 | [Uygarlık Tarihi ve Yeni Çağ](19-uygarlik-ve-yeni-cag/) | 2 | 76–77 |
-
-75 makalenin kimliği ve Türkçe kaynak bağlantısı kayıtlı. 19. serideki 76 ve 77 numaralı yerler kaynak eşleştirmesi bekliyor.
+**Newroza Kawa Uygarlığı** bu soruları ortak hayata taşır. [Uygarlığın Temeli](10-uygarligin-temeli/) bilim, yönetim, ekonomi ve ahlak arasındaki ilişkiyi açıklar. [Kürdistan](18-uygarlik-tarihi-nk/) tarihsel incelemeler içinde, [Fıtrat ve Ahlak Çağı](19-uygarlik-ve-yeni-cag/) ise yeni çağın kuruluşu bağlamında yer alır. Genel numaralar korunmuştur.

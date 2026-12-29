@@ -4,6 +4,20 @@ Zanistarast · 7 makale
 
 [Seriler](../README.md) · [Yazım kuralları](../../AGENTS.md)
 
+## Türkçe taslaklar
+
+| Genel | Seri | Makale | Ana soru | Dosyalar |
+|---:|---:|---|---|---|
+| 21 | 1 | Bütünleşik insanda öz, duygu, akıl ve etik | Duygu ve akıl aynı insanın ahlaki tercihine nasıl katılır? | [Word](A13.docx) · [PDF](A13.pdf) |
+| 22 | 2 | Duygunun oluşumu ve ölçümü | Bir duygunun oluşumu hangi izlerden anlaşılır? | [Word](A12.docx) · [PDF](A12.pdf) |
+| 23 | 3 | Mevcut bilgiden yeni bilgiye: yenilik ve akıl | Akıl elindeki bilgiden yeni bir bilgiye nasıl ulaşır? | [Word](H05.docx) · [PDF](H05.pdf) |
+| 24 | 4 | İyi Nedir, Kötü Nedir? | Bir davranışın iyiliği veya kötülüğü neye göre değerlendirilir? | [Word](A05.docx) · [PDF](A05.pdf) |
+| 25 | 5 | İkinci Bilenin Değerlendirmeye Katkısı: Belirli Bir Hata İçin Ek Gerekçe | Yeni bir inceleme hangi hatayı açığa çıkarabilir? | [Word](A06.docx) · [PDF](A06.pdf) |
+| 26 | 6 | Sevgi, Bilme Yönelimi ve Epistemik Gerekçe | Sevgi insanı bilmeye nasıl yöneltir? | [Word](Y03-SEVGI-01.docx) · [PDF](Y03-SEVGI-01.pdf) |
+| 27 | 7 | Zihin, Zekâ ve Akıl | Zihin, zekâ ve akıl hangi işleri görür? | [Word](ZS-MIND-C05.docx) · [PDF](ZS-MIND-C05.pdf) |
+
+## Kaynak kayıtları
+
 | Genel sıra | Seri içi sıra | Makale | Kaynak kimliği | Sürüm |
 |---:|---:|---|---|---|
 | 21 | 1 | [Bütünleşik insanda öz, duygu, akıl ve etik](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/tr.html) | A13 | v06-r01 |
