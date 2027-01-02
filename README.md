@@ -1,8 +1,10 @@
-**[Yeniden yazım dizini · 19 seri ve 77 makale](seriler/README.md)** · [Yazım kuralları](AGENTS.md)
+**[21 başlık · 16 tematik seri, 77 Zenodo ön baskısı ve 5 uygulama serisi taslağı](okuma/README.md)** · [DOI listesi](okuma/77-makale.csv)
 
-> Güncel kavram kaynağı: [Zanabûn’da ikinci bilen ve Rasterast’ın bilim–toplum ilişkisi](docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md) · [Makine kaydı](ZANABUN-CONTEXT.json).
+**[Türkçe taslak arşivi · 19 seri ve 77 makale](seriler/README.md)** · [Yazım kuralları](AGENTS.md)
 
-## Güncel Hebûn ontolojisi · 12 Aralık 2026
+> 12 Aralık 2026 tarihli kavram kaydı · [Zanabûn’da ikinci bilen ve Rasterast’ın bilim–toplum ilişkisi](docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md) · [Makine kaydı](ZANABUN-CONTEXT.json).
+
+## Hebûn ontolojisi · 12 Aralık 2026 tarihli kavram kaydı
 
 [Güncel kavramlar ve iki yönlü araştırma yöntemi](docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) · [Makine kaydı](HEBUN-CONTEXT.json). Öz’ün zamansızlığı ve değişmezliği; Öz–Tek–Yek–Varlıksı ayrımı; insanın ölçü oluşu; Zelal–Delal; fıtrî ve iradî ahlak bu ortak kayıttan okunur. İlgili eski özetler bu kapsamda güncel tanım sayılmaz. Yayımlanmış metinler kendi sürümleriyle korunur.
 
@@ -20,7 +22,7 @@ AI araçlarının gerçek kullanımı makale bazındaki açıklamalarda korunur.
 
 Son kabul edilmiş makaleler özel hazırlık alanındaki kesin dosya kimlikleriyle izlenir.
 Önce hedef dergiye gönderim, ardından ilgili derginin izin verdiği ön baskı/arşiv ve DOI yolu uygulanır.
-Bu sayfa yeni makalelerin kamuya yayımlandığını veya dergi kabulü aldığını bildirmez.
+Tematik dizin, Zenodo’daki açık erişimli İngilizce ön baskıları gösterir. Dergilere sunulan nüshalar ve hakemlik süreçleri ayrıca izlenir.
 
 Kamuya açık kavramsal bağlam: [Evrenin sistemi v04](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md) · [sürümlü JSON](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/graph/evrenin-sistemi.json).
 Bu modelin kurucu tanım, analoji, hipotez ve gözlemsel dayanak statüleri korunur.
@@ -31,7 +33,7 @@ güncel yayın veya yeni bağımsız bilimsel sonuç sayılmaz. Kod ve araçlar�
 
 ## Depolar arası giriş
 
-- [hebun-zanabun](https://github.com/veysieken000-ctrl/hebun-zanabun) — Hebûn/Zanabûn vitrini; yayıma uygun çalışmaların ortak giriş ve atıf kataloğu
+- [hebun-zanabun](https://github.com/veysieken000-ctrl/hebun-zanabun) — Hebûn ve Zanabûn’un önceki sürümleri, modeller ve sınama kayıtları
 - [zanistarast-ai-native-model](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model) — Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları
 - [zanistarast-ontology](https://github.com/veysieken000-ctrl/zanistarast-ontology) — Ontolojik kavram, ilişki ve varlık modellerinin alan deposu
 - [zanistarast-formal-foundations](https://github.com/veysieken000-ctrl/zanistarast-formal-foundations) — Biçimsel tanım, koşullu matematik, ispat ve doğrulama araçları

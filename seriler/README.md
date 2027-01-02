@@ -1,4 +1,8 @@
-# Yeniden yazım dizini
+# Türkçe taslaklar · Yeniden yazım dizini
+
+[Güncel okuma düzeni · 21 başlık ve 77 DOI](../okuma/README.md)
+
+Bu arşivdeki 19 seri, Word ve PDF taslaklarının ilk yerleşimini korur. Aynı çalışmalar tematik dizinde Corpus sırası ve M koduyla bulunabilir.
 
 **19 seri · 77 makale**  
 [Çalışma kuralları](../AGENTS.md) · [Yazar profili](../README.md) · [Kaynak dizin](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/821cda52aff74759aa4f64c82da8ad7b560f53d1/PUBLIC-MEDIA-SERIES-REGISTRY.json)
